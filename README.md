@@ -25,4 +25,4 @@ Three fixes merged into Hugging Face's [sentence-transformers](https://github.co
 
 ### Reach me
 
-[LinkedIn](https://www.linkedin.com/in/yuvraj-kumar-singh-30a865255/) · sing2489@purdue.edu
+[LinkedIn](https://www.linkedin.com/in/yuvraj-k-singh/) · sing2489@purdue.edu
